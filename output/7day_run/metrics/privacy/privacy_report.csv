@@ -1,0 +1,7 @@
+Metric,Value,Unit
+"Centralized raw points (all houses, mains+fridge)",604800,points
+Centralized raw transfer size,2.307,MB
+Federated model parameters,3558,params
+Federated one-way payload per client per round,13.898,KB
+"Federated total transfer per round (up+down, all clients)",83.391,KB
+Federated total transfer for full training,2.036,MB

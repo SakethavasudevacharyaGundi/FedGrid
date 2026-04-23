@@ -1,0 +1,66 @@
+{
+  "house1": {
+    "mains_cost_min": 0.007414103333333335,
+    "mains_cost_max": 0.28633643000000003,
+    "fridge_cost_min": 0.00019233333333333336,
+    "fridge_cost_max": 0.016591333333333336
+  },
+  "house2": {
+    "mains_cost_min": 0.022429426666666672,
+    "mains_cost_max": 0.32386158333333337,
+    "fridge_cost_min": 0.005188666666666668,
+    "fridge_cost_max": 0.011593000000000003
+  },
+  "house5": {
+    "mains_cost_min": 0.02950782666666667,
+    "mains_cost_max": 0.3848516600000001,
+    "fridge_cost_min": 0.0023573333333333337,
+    "fridge_cost_max": 0.020593333333333335
+  },
+  "tariff_per_kwh": 0.2,
+  "sample_seconds": 6,
+  "phase4_forecast": {
+    "house1": {
+      "mains_cost_min": 0.007414103485643864,
+      "mains_cost_max": 0.28633642196655273,
+      "lookback": 24,
+      "horizon": 6,
+      "raw_split_index": 154,
+      "scaler_fit_rows": 154,
+      "train_sequence_count": 125,
+      "test_sequence_count": 34,
+      "split_mode": "practical",
+      "test_targets_start_at_or_after_raw_split": true,
+      "test_input_may_include_presplit_context": true,
+      "train_targets_end_before_raw_split": true
+    },
+    "house2": {
+      "mains_cost_min": 0.02242942713201046,
+      "mains_cost_max": 0.32386156916618347,
+      "lookback": 24,
+      "horizon": 6,
+      "raw_split_index": 139,
+      "scaler_fit_rows": 139,
+      "train_sequence_count": 110,
+      "test_sequence_count": 30,
+      "split_mode": "practical",
+      "test_targets_start_at_or_after_raw_split": true,
+      "test_input_may_include_presplit_context": true,
+      "train_targets_end_before_raw_split": true
+    },
+    "house5": {
+      "mains_cost_min": 0.07149239629507065,
+      "mains_cost_max": 0.3776858150959015,
+      "lookback": 24,
+      "horizon": 6,
+      "raw_split_index": 137,
+      "scaler_fit_rows": 137,
+      "train_sequence_count": 108,
+      "test_sequence_count": 30,
+      "split_mode": "practical",
+      "test_targets_start_at_or_after_raw_split": true,
+      "test_input_may_include_presplit_context": true,
+      "train_targets_end_before_raw_split": true
+    }
+  }
+}
